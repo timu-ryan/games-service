@@ -1,0 +1,38 @@
+
+GET http://localhost:5163/
+
+
+###
+GET http://localhost:5163/games
+
+###
+GET http://localhost:5163/games/4
+
+
+###
+POST http://localhost:5163/games
+Content-Type: application/json
+
+{
+  "name": "God of War",
+  "genre": "Action Adventure",
+  "price": 49.99,
+  "releaseDate": "2018-04-20"
+}
+
+
+###
+PUT http://localhost:5163/games/2
+Content-Type: application/json
+
+{
+  "name": "The Legend of Zelda: Breath of the Wild",
+  "genre": "Action Adventure",
+  "price": 59.99,
+  "releaseDate": "2017-03-03"
+}
+
+
+###
+DELETE http://localhost:5163/games/3
+
