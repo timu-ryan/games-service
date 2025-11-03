@@ -4,10 +4,10 @@ namespace GameStore.Api.Data;
 
 public static class DataExtensions
 {
-  public static void MigrateDb(this WebApplication app)
+  public static async Task MigrateDbAsync(this WebApplication app)
   {
     using var scope = app.Services.CreateScope();
     var dbContet = scope.ServiceProvider.GetRequiredService<GameStoreContext>();
-    dbContet.Database.Migrate();
+    await dbContet.Database.MigrateAsync();
   }
 }
